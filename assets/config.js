@@ -15,7 +15,7 @@ window.CAU_HINH = {
   zalo: "0900000000",
 
   // Địa chỉ web. Bước "Cài đặt lần đầu" tự điền, không cần sửa tay.
-  diaChiWeb: "https://ten-tai-khoan.github.io/ten-repo/",
+  diaChiWeb: "https://batdongsandongtien.github.io/mau-web-bds/",
 
   // Màu điểm nhấn (dấu chấm sau tiêu đề, nút chính). Chỉ một màu.
   mauNhan: "#e8302a",

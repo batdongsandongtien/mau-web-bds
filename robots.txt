@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ten-tai-khoan.github.io/ten-repo/sitemap.xml
+Sitemap: https://batdongsandongtien.github.io/mau-web-bds/sitemap.xml
