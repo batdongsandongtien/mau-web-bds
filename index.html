@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<script>if(/[?&]demo\b/.test(location.search))location.replace("bang-hang.html"+location.search)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tên Thương Hiệu | Bất động sản dòng tiền</title>
+<meta name="description" content="Môi giới tòa nhà cho thuê, căn hộ dịch vụ và nhà mặt phố. Mỗi tòa có số phòng, doanh thu thuê và lợi suất để anh chị so sánh trước khi xem nhà.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tên Thương Hiệu">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Tên Thương Hiệu | Bất động sản dòng tiền">
+<meta property="og:description" content="Môi giới tòa nhà cho thuê, căn hộ dịch vụ và nhà mặt phố. Mỗi tòa có số phòng, doanh thu thuê và lợi suất để anh chị so sánh trước khi xem nhà.">
+<meta property="og:url" content="https://ten-tai-khoan.github.io/ten-repo/">
+<link rel="canonical" href="https://ten-tai-khoan.github.io/ten-repo/">
+<meta property="og:image" content="https://ten-tai-khoan.github.io/ten-repo/assets/img/og/trang-chu.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=1">
+<style>
+/* Trang giới thiệu */
+.gt h1,.gt h2,.gt h3{font-family:var(--serif);font-weight:400;letter-spacing:-.005em;line-height:1.15;text-wrap:balance;margin:0}
+.ul{display:inline-block;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink);padding:4px 0 3px;font-size:15px}
+.ul:hover{opacity:.7}
+
+/* Mở đầu: tiêu đề chồng lên ảnh */
+.g-hero{position:relative;padding:72px 0 96px}
+.g-hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}
+.g-hero .txt{position:relative;z-index:2;padding-top:0}
+.g-hero .eb{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.g-hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.02;margin:14px 0 22px;white-space:nowrap}
+.g-hero p{font-size:clamp(17px,1.7vw,21px);line-height:1.5;color:var(--ink-2);margin:0 0 30px;max-width:440px;text-wrap:pretty}
+.g-hero .txt{margin-right:-20%}
+.g-hero figure{margin:0 0 0 24px;aspect-ratio:5/5;overflow:hidden;background:var(--surface-2)}
+.g-hero img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){
+  .g-hero{padding:36px 0 56px}
+  .g-hero .wrap{grid-template-columns:1fr}
+  .g-hero .txt{padding-top:0;margin-right:0}
+  .g-hero h1{white-space:normal}
+  .g-hero figure{margin:30px 0 0 18%;aspect-ratio:4/5}
+  .g-hero .cta-row{order:3;margin-top:26px}
+}
+
+/* Dịch vụ: lưới 3 x 2, icon nét mảnh, kẻ dọc phải */
+.g-sec{padding:88px 0}
+.g-sec h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:40px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px}
+.svc div{display:flex;flex-direction:column;padding:28px 0 36px;border-top:1px solid var(--line)}
+.svc svg{display:block;width:30px;height:30px;margin-bottom:22px;stroke:var(--ink-2);fill:none;stroke-width:1}
+.svc b{font-weight:400;font-size:18px;line-height:1.35;color:var(--ink)}
+.svc span{display:block;font-size:14px;line-height:1.65;color:var(--muted);margin-top:8px;max-width:320px}
+@media (max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){
+  .g-sec{padding:60px 0}
+  .g-sec h2{margin-bottom:24px}
+  .svc{grid-template-columns:1fr}
+  .svc div{display:grid;grid-template-columns:30px 1fr;column-gap:18px;padding:22px 0 24px}
+  .svc svg{grid-row:span 2;margin:2px 0 0}
+  .svc span{margin-top:6px}
+}
+
+/* Vì sao chọn: số lớn 01 02 03 + ảnh */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+.why figure{margin:0;position:sticky;top:96px;aspect-ratio:4/5;overflow:hidden;background:var(--surface-2)}
+.why img{width:100%;height:100%;object-fit:cover}
+.why ol{list-style:none;margin:0;padding:0}
+.why li{border-top:1px solid var(--line);padding:30px 0 34px}
+.why .n{font-family:var(--serif);font-size:32px;line-height:1;color:var(--muted)}
+.why h3{font-size:22px;margin:14px 0 10px}
+.why p{margin:0;color:var(--ink-2);max-width:460px}
+@media (max-width:760px){.why{grid-template-columns:1fr;gap:28px}.why figure{position:static}}
+
+/* Dải chữ */
+.strip{background:var(--surface-2);padding:18px 0;font-size:clamp(14px,1.35vw,18px);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;white-space:nowrap}
+.strip i{font-style:normal;color:var(--muted)}
+@media (max-width:760px){.strip{padding:16px 0;font-size:12.5px}.strip .wrap{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;row-gap:10px}.strip i{display:none}.strip span:nth-of-type(3n+2){text-align:center}.strip span:nth-of-type(3n){text-align:right}}
+
+/* Lưới ảnh sát nhau */
+.pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:start;padding:72px 0 120px}
+.pics img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--surface-2)}
+.pics img:nth-child(even){margin-top:72px}
+@media (max-width:760px){.pics{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:44px 0 72px}.pics img:nth-child(even){margin-top:40px}}
+
+/* Khối cát căn giữa */
+.promo{background:var(--surface-2);text-align:center;padding:96px 0}
+.promo h2{font-size:clamp(30px,4vw,48px);text-transform:none!important}
+.promo p{font-size:clamp(16px,1.6vw,20px);color:var(--ink-2);margin:14px auto 26px;max-width:620px}
+@media (max-width:560px){.promo{padding:64px 0}}
+
+/* Nhà sáng lập: khối xám xanh */
+.founder{background:var(--dark);color:var(--on-dark);text-align:center;padding:96px 0}
+.founder .pt[hidden]{display:none}
+.founder .pt{display:block;width:152px;height:152px;border-radius:50%;object-fit:cover;margin:0 auto 26px;border:1px solid var(--dark-line)}
+.founder .eb{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark-3)}
+.founder q{display:block;font-family:var(--serif);font-size:clamp(24px,3vw,34px);line-height:1.35;max-width:760px;margin:22px auto 22px;quotes:"“" "”"}
+.founder .who{font-size:15px;color:var(--on-dark-2)}
+.founder .who b{font-weight:500;color:var(--on-dark)}
+.founder .role{font-size:14px;color:var(--on-dark-3);margin-top:6px}
+@media (max-width:560px){.founder{padding:64px 0}.founder .pt{width:120px;height:120px;margin-bottom:22px}}
+
+/* Liên hệ: ảnh + khung chồng lên */
+.contact{background:var(--surface-2);padding:88px 0}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}
+.contact figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:var(--bg)}
+.contact img{width:100%;height:100%;object-fit:cover}
+.contact .box{background:var(--bg);border:1px solid var(--line);padding:40px 36px;margin-left:-64px;position:relative}
+.contact .box p{color:var(--ink-2);margin:12px 0 24px}
+.contact .tel{font-family:var(--serif);font-size:26px;margin:0 0 22px}
+.contact .tel a{text-decoration:none}
+@media (max-width:760px){
+  .contact{padding:0 0 56px}
+  .contact .wrap{grid-template-columns:1fr;padding:0}
+  .contact .box{margin:-48px 16px 0;padding:28px 20px}
+}
+.foot{margin-top:0}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./" data-brand>Tên Thương Hiệu</a>
+  <nav class="nav"><a href="./" aria-current="page">Giới thiệu</a><a href="bang-hang.html">Bảng hàng</a><a href="ban-do.html">Bản đồ</a><a href="#lien-he">Liên hệ</a></nav>
+  <a class="call" data-tel href="#">☎ <span data-so></span></a>
+</div></header>
+
+<main class="gt">
+<section class="g-hero"><div class="wrap">
+  <div class="txt">
+    <div class="eb" data-slogan></div>
+    <h1><span data-brand>Tên Thương Hiệu</span><span class="dot">.</span></h1>
+    <p data-mo-ta></p>
+    <div class="cta-row"><a class="ul" href="bang-hang.html">Xem bảng hàng</a> &nbsp; <a class="ul" href="ban-do.html">Xem bản đồ</a></div>
+  </div>
+  <figure><img src="assets/img/gioi-thieu/hero.jpg" alt="Ảnh tòa nhà" width="1120" height="1400"></figure>
+</div></section>
+
+<section class="g-sec" id="dich-vu"><div class="wrap">
+  <h2>Dịch vụ<span class="dot">.</span></h2>
+  <div class="svc" id="dichVu"></div>
+</div></section>
+
+<section class="g-sec" style="padding-top:0"><div class="wrap">
+  <h2>Vì sao chọn <span data-brand>Tên Thương Hiệu</span>?</h2>
+  <div class="why">
+    <figure><img src="assets/img/gioi-thieu/anh-2.jpg" alt="Ảnh tòa nhà" loading="lazy" width="1050" height="1400"></figure>
+    <ol id="lyDo"></ol>
+  </div>
+</div></section>
+
+<div class="strip" aria-hidden="true" id="linhVuc"><div class="wrap"></div></div>
+
+<div class="wrap"><div class="pics">
+  <img src="assets/img/gioi-thieu/anh-1.jpg" alt="Ảnh tòa nhà" loading="lazy">
+  <img src="assets/img/gioi-thieu/anh-2.jpg" alt="Ảnh tòa nhà" loading="lazy">
+  <img src="assets/img/gioi-thieu/anh-3.jpg" alt="Ảnh tòa nhà" loading="lazy">
+  <img src="assets/img/gioi-thieu/anh-4.jpg" alt="Ảnh tòa nhà" loading="lazy">
+</div></div>
+
+<section class="promo"><div class="wrap">
+  <h2>Xem tòa nhà trên bản đồ<span class="dot">.</span></h2>
+  <p>Mỗi tòa đang chào hiện ở vị trí gần đúng theo khu vực, kèm ảnh, giá và lợi suất.</p>
+  <a class="ul" href="ban-do.html">Mở bản đồ →</a>
+</div></section>
+
+<section class="founder"><div class="wrap">
+  <img class="pt" id="anhNguoi" src="assets/img/gioi-thieu/nguoi-phu-trach.jpg" alt="" width="720" height="720" loading="lazy" hidden>
+  <div class="eb" data-chuc-danh></div>
+  <q id="trichDan"></q>
+  <div class="who"><b data-ten></b> · <span data-brand>Tên Thương Hiệu</span></div>
+  <div class="role" id="moTaNguoi"></div>
+</div></section>
+
+<section class="contact"><div class="wrap">
+  <figure><img src="assets/img/gioi-thieu/anh-4.jpg" alt="Ảnh tòa nhà" loading="lazy"></figure>
+  <div class="box">
+    <h2 style="font-size:clamp(26px,3vw,34px)">Bắt đầu trao đổi<span class="dot">.</span></h2>
+    <p>Anh chị đang tìm tòa nhà cho thuê, hoặc cần bán, cho thuê tòa đang có? Nhắn Zalo hoặc gọi trực tiếp.</p>
+    <div class="tel"><a data-tel href="#"><span data-so></span></a></div>
+    <div class="btns"><a class="btn primary" data-zalo href="#">Nhắn Zalo</a><a class="btn" data-tel href="#">Gọi ngay</a></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="foot" id="lien-he"><div class="wrap">
+  <div><b data-brand>Tên Thương Hiệu</b><div data-slogan></div><div style="margin-top:10px"><span data-chuc-danh></span> · <span data-lien-he></span></div><div><a data-zalo href="#">Nhắn Zalo</a> · <a data-tel href="#">Gọi ngay</a></div></div>
+  <div><small>Ảnh trên trang giới thiệu mang tính minh họa. Thông tin từng tòa đang chào xem tại Bảng hàng.</small><small>© <span data-nam></span> <span data-brand>Tên Thương Hiệu</span> · <a href="bao-mat.html">Chính sách bảo mật</a></small><small data-ghi-nguon></small></div>
+</div></footer>
+<div class="fab"><a class="t" data-tel href="#">Gọi</a><a class="z" data-zalo href="#">Zalo</a></div>
+
+<script src="assets/config.js"></script>
+<script src="assets/app.js?v=1"></script>
+<script>
+(() => {
+  const C = CAU_HINH, { esc } = BDS;
+  const ICON = {
+    "toa-nha": '<rect x="4" y="10" width="10" height="18"/><rect x="14" y="4" width="14" height="24"/><path d="M18 9h6M18 14h6M18 19h6M8 15h3M8 20h3"/>',
+    "cho-thue": '<circle cx="11" cy="16" r="6"/><path d="M17 16h12M25 16v5M29 16v4"/>',
+    "van-hanh": '<rect x="4" y="4" width="24" height="24"/><path d="M4 12h24M4 20h24M12 4v24M20 4v24"/>',
+    "phap-ly": '<path d="M16 4v24M8 28h16M6 10h20M6 10l-3 9h6zM26 10l-3 9h6z"/>',
+    "thi-cong": '<path d="M4 28h24M7 28V14l9-8 9 8v14M13 28v-8h6v8"/>',
+    "vay-von": '<rect x="4" y="9" width="24" height="16"/><circle cx="16" cy="17" r="4"/><path d="M4 13h3M25 21h3"/>',
+    "ban-do": '<path d="M4 8l8-3 8 3 8-3v19l-8 3-8-3-8 3z"/><path d="M12 5v19M20 8v19"/>',
+    "tu-van": '<path d="M5 7h22v14H14l-6 5v-5H5z"/><path d="M10 12h12M10 16h8"/>'
+  };
+  const svg = k => `<svg viewBox="0 0 32 32">${ICON[k] || ICON["toa-nha"]}</svg>`;
+  document.getElementById("dichVu").innerHTML = (C.dichVu || []).slice(0, 6)
+    .map(d => `<div>${svg(d.bieuTuong)}<b>${esc(d.ten)}</b><span>${esc(d.moTa)}</span></div>`).join("");
+  document.getElementById("lyDo").innerHTML = (C.lyDo || []).slice(0, 3)
+    .map((l, i) => `<li><div class="n">0${i + 1}</div><h3>${esc(l.tieuDe)}</h3><p>${esc(l.noiDung)}</p></li>`).join("");
+  const lv = C.linhVuc || [], strip = document.getElementById("linhVuc");
+  if (lv.length) strip.firstElementChild.innerHTML = lv.map(x => `<span>${esc(x)}</span>`).join("<i>·</i>"); else strip.remove();
+  const ng = C.nguoiPhuTrach || {};
+  document.getElementById("trichDan").textContent = ng.trichDan || "";
+  document.getElementById("moTaNguoi").textContent = ng.moTa || "";
+  if (ng.coAnh) { const a = document.getElementById("anhNguoi"); a.alt = C.chuyenVien + ", " + C.thuongHieu; a.hidden = false; }
+})();
+</script>
+</body>
+</html>

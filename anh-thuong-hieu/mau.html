@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Mẫu ảnh thương hiệu</title>
+<!-- Mở file này kèm ?loai=<tên mẫu>&nen=sang|toi để xem một mẫu. Danh sách mẫu ở cuối file. -->
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#888}
+.c{position:relative;overflow:hidden;font-family:"Be Vietnam Pro",sans-serif;background:#fdfdfc;color:#111110}
+.c.toi{background:#2f2d2b;color:#f5f2ed}
+.dot{color:var(--nhan,#e8302a)}
+.serif{font-family:"Bodoni Moda",serif;font-optical-sizing:none;font-variation-settings:"opsz" 11;font-weight:500;letter-spacing:-.01em;line-height:1}
+.eb{font-weight:600;text-transform:uppercase;color:#2e2c2a}.toi .eb{color:#e6e1d9}
+.phu{color:#1d1c1a;font-weight:500}.toi .phu{color:#f5f2ed}
+.mo{color:#8a867f}.toi .mo{color:#b9b3a9}
+.vach{border-color:#d9d6d0!important}.toi .vach{border-color:rgba(243,240,235,.22)!important}
+.nowrap,.fit{white-space:nowrap}
+
+/* Ảnh chia sẻ link (OG) 1200×630, xuất 2400×1260 */
+.og{width:1200px;height:630px}
+.og .t{position:absolute;left:64px;top:56px;right:64px;bottom:52px;display:flex;flex-direction:column}
+.og .eb{font-size:24px;letter-spacing:.14em}
+.og h1{font-size:100px;margin:18px 0 22px}
+.og p{font-size:34px;line-height:1.38;margin:0;font-weight:400;max-width:1000px}
+.og .ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:28px;border-top:2px solid;padding-top:22px}
+.og .ft b{font-family:"Bodoni Moda",serif;font-optical-sizing:none;font-variation-settings:"opsz" 11;font-weight:500;font-size:34px}
+.og .tel{background:var(--nhan,#e8302a);color:#fff;font-weight:600;padding:12px 22px;font-size:32px}
+
+/* Ảnh bìa Facebook 1640×924, xuất 2048×1154. Chữ nằm trong dải an toàn y 160–425
+   vì ảnh đại diện che nửa dưới ở giữa trên điện thoại. */
+.fb{width:1640px;height:924px;text-align:center}
+.fb .in{position:absolute;left:120px;right:120px;top:178px}
+.fb .eb{font-size:20px;letter-spacing:.28em}
+.fb h1{font-size:110px;margin:16px 0 22px}
+.fb p{margin:0;font-size:24px}
+
+/* Zalo zStyle: hiện toàn màn hình điện thoại 1080×2340. Chữ trong dải y 470–1040. */
+.zs{width:1080px;height:2340px;text-align:center}
+.zs .in{position:absolute;left:80px;right:80px;top:470px}
+.zs .eb{font-size:24px;letter-spacing:.22em}
+.zs h1{font-size:164px;margin:30px 0 36px}
+.zs .ln{width:80px;height:2px;background:#b9b5ad;margin:0 auto 32px}
+.zs p{margin:0;font-size:33px;line-height:1.6}
+
+/* Ảnh bìa Zalo OA 1280×720 */
+.zl{width:1280px;height:720px;display:flex;align-items:center}
+.zl .in{width:100%;padding:0 9%;display:flex;align-items:center;justify-content:space-between;gap:6%}
+.zl .eb{font-size:15px;letter-spacing:.16em;margin-bottom:.9em}
+.zl h1{font-size:104px;margin:0}
+.zl p{margin:0;font-size:24px;line-height:1.5;max-width:470px;border-left:2px solid;padding-left:1.4em}
+
+/* Logo vuông 1080×1080 (ảnh đại diện Facebook, Zalo, TikTok; bị cắt tròn) */
+.lg{width:1080px;height:1080px;padding:0 110px;display:flex;align-items:center;justify-content:center;text-align:center}
+.lg h1{font-size:196px;margin:0;transform:translateY(-10px)}
+.toi.lg h1{font-weight:600}
+
+/* Bài đăng 4:5 1080×1350, xuất 1638×2048 */
+.bd{width:1080px;height:1350px;padding:110px 96px 0}
+.bd .eb{font-size:22px;letter-spacing:.24em}
+.bd h1{font-size:140px;line-height:1.02;margin:150px 0 0}
+.bd h2{font-size:84px;line-height:1.05;margin:28px 0 56px}
+.bd p.lead{font-size:36px;line-height:1.5;margin:80px 0 0;max-width:880px;font-weight:500}
+.bd .rows>div{border-top:1px solid;padding:36px 0 40px;display:grid;grid-template-columns:110px 1fr}
+.bd .rows .n{font-family:"Bodoni Moda",serif;font-size:46px;line-height:1}
+.bd .rows b,.bd .sv b{display:block;font-family:"Bodoni Moda",serif;font-optical-sizing:none;font-variation-settings:"opsz" 11;font-weight:500;font-size:46px;line-height:1.15}
+.bd .rows span,.bd .sv span{display:block;font-size:28px;line-height:1.55;margin-top:14px;font-weight:500}
+.bd .sv{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.bd .sv>div{border-top:1px solid;padding:38px 0 50px}
+.bd .sv span{font-size:26px}
+.bd .ct{margin-top:120px;border-top:1px solid;padding-top:44px}
+.bd .ct .k{font-size:21px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.bd .ct .v{font-size:54px;font-weight:500;margin:10px 0 34px}
+.bd .ft{position:absolute;left:96px;right:96px;bottom:84px;border-top:1px solid;padding-top:26px;display:flex;justify-content:space-between;align-items:baseline;font-size:22px;font-weight:500}
+.bd .ft .serif{font-size:30px}
+</style></head>
+<body><div id="r"></div>
+<script src="../assets/config.js"></script>
+<script>
+const C = window.CAU_HINH, q = new URLSearchParams(location.search);
+const loai = q.get("loai") || "og-trang-chu", toi = q.get("nen") === "toi";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const so = String(C.dienThoai || "").replace(/\D/g, "").replace(/^(\d{4})(\d{3})(\d{3})$/, "$1 $2 $3");
+const web = String(C.diaChiWeb || "").replace(/^https?:\/\//, "").replace(/\/$/, "");
+const B = esc(C.thuongHieu), dot = '<span class="dot">.</span>';
+// Tách tên thương hiệu thành 2 dòng gần bằng nhau (dùng cho logo, zStyle)
+function haiDong(t) {
+  const w = String(t).split(/\s+/); if (w.length < 2) return esc(t);
+  let best = 1, lech = 1e9;
+  for (let i = 1; i < w.length; i++) { const d = Math.abs(w.slice(0, i).join(" ").length - w.slice(i).join(" ").length); if (d < lech) { lech = d; best = i; } }
+  return esc(w.slice(0, best).join(" ")) + "<br>" + esc(w.slice(best).join(" "));
+}
+const lv = (C.linhVuc || []).map(esc), lvDong = lv.join('<i class="mo" style="font-style:normal;margin:0 .55em">·</i>');
+const lvHai = lv.length > 3 ? lv.slice(0, Math.ceil(lv.length / 2)).join(" · ") + "<br>" + lv.slice(Math.ceil(lv.length / 2)).join(" · ") : lv.join(" · ");
+const ftBD = n => `<div class="ft vach"><span class="serif">${B}${dot}</span><span>${n} / 4</span></div>`;
+
+const MAU = {
+  "og-trang-chu": `<div class="c og"><div class="t"><div class="eb nowrap">${esc(C.khauHieu)}</div><h1 class="serif fit nowrap">${B}${dot}</h1><p>${esc(C.moTaNgan)}</p><div class="ft vach"><b>${esc(C.chuyenVien)}</b><span class="tel">☎ ${so}</span></div></div></div>`,
+  "og-bang-hang": `<div class="c og"><div class="t"><div class="eb nowrap">Bảng hàng · ${B}</div><h1 class="serif">Tòa nhà<br>đang chào${dot}</h1><p>Số phòng, doanh thu thuê và lợi suất<br>của từng tòa để so sánh nhanh.</p><div class="ft vach"><b>${B}</b><span class="tel">☎ ${so}</span></div></div></div>`,
+  "og-ban-do": `<div class="c og"><div class="t"><div class="eb nowrap">Bản đồ · ${B}</div><h1 class="serif">Tòa nhà<br>trên bản đồ${dot}</h1><p>Vị trí gần đúng theo khu vực,<br>kèm ảnh, giá và lợi suất từng tòa.</p><div class="ft vach"><b>${B}</b><span class="tel">☎ ${so}</span></div></div></div>`,
+  "fb-bia": `<div class="c fb"><div class="in"><div class="eb">${esc(C.khauHieu)}</div><h1 class="serif fit nowrap">${B}${dot}</h1><p class="phu nowrap">${lvDong}</p></div></div>`,
+  "zalo-zstyle": `<div class="c zs"><div class="in"><div class="eb">${esc(C.khauHieu)}</div><h1 class="serif fit">${haiDong(C.thuongHieu)}${dot}</h1><div class="ln"></div><p class="phu">${lvHai}</p></div></div>`,
+  "zalo-oa-bia": `<div class="c zl"><div class="in"><div><div class="eb nowrap">${esc(C.khauHieu)}</div><h1 class="serif fit">${haiDong(C.thuongHieu)}${dot}</h1></div><p class="phu vach">${esc(C.moTaNgan)}<br><br>${so}${web && !/ten-tai-khoan/.test(web) ? "<br>" + esc(web) : ""}</p></div></div>`,
+  "logo": `<div class="c lg"><h1 class="serif fit">${haiDong(C.thuongHieu)}${dot}</h1></div>`,
+  "bai-dang-1": `<div class="c bd"><div class="eb">${esc(C.khauHieu)}</div><h1 class="serif fit">${haiDong(C.thuongHieu)}${dot}</h1><p class="lead phu">${esc(C.moTaNgan)}</p>${ftBD(1)}</div>`,
+  "bai-dang-2": `<div class="c bd"><div class="eb">Cách chúng tôi làm</div><h2 class="serif">Vì sao chọn<br>${B}?</h2><div class="rows">${(C.lyDo || []).slice(0, 3).map((l, i) => `<div class="vach"><div class="n mo">0${i + 1}</div><div><b>${esc(l.tieuDe)}</b><span class="phu">${esc(l.noiDung)}</span></div></div>`).join("")}</div>${ftBD(2)}</div>`,
+  "bai-dang-3": `<div class="c bd"><div class="eb">Dịch vụ</div><h2 class="serif">Chúng tôi làm gì${dot}</h2><div class="sv">${(C.dichVu || []).slice(0, 6).map(d => `<div class="vach"><b>${esc(d.ten)}</b><span class="phu">${esc(d.moTa)}</span></div>`).join("")}</div>${ftBD(3)}</div>`,
+  "bai-dang-4": `<div class="c bd toi"><div class="eb">Liên hệ</div><h2 class="serif">Bảng hàng<br>và bản đồ tòa nhà${dot}</h2><p class="lead phu" style="margin-top:0">Xem các tòa đang chào kèm số phòng, doanh thu thuê và lợi suất.</p><div class="ct vach">${web && !/ten-tai-khoan/.test(web) ? `<div class="k">Website</div><div class="v">${esc(web)}</div>` : ""}<div class="k">Zalo · Điện thoại</div><div class="v">${so}</div></div>${ftBD(4)}</div>`
+};
+document.documentElement.style.setProperty("--nhan", C.mauNhan || "#e8302a");
+document.getElementById("r").innerHTML = MAU[loai] || `<p style="padding:20px">Chưa có mẫu "${esc(loai)}". Các mẫu: ${Object.keys(MAU).join(", ")}</p>`;
+const khung = document.querySelector(".c"); if (khung && toi) khung.classList.add("toi");
+
+// Tên thương hiệu dài: thu nhỏ chữ tiêu đề đến khi vừa khung
+window.vuaKhung = async () => {
+  await document.fonts.ready;
+  for (const h of document.querySelectorAll(".fit")) {
+    const cha = h.parentElement, cs = getComputedStyle(cha);
+    const rong = cha.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    let co = parseFloat(getComputedStyle(h).fontSize);
+    while ((h.scrollWidth > rong || h.getBoundingClientRect().width > rong) && co > 30) { co -= 2; h.style.fontSize = co + "px"; }
+  }
+  return true;
+};
+window.vuaKhung();
+</script>
+</body></html>

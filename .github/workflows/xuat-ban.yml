@@ -1,0 +1,38 @@
+name: "3. Xuất bản web"
+# Tự chạy mỗi khi có thay đổi, hoặc sau bước 1 và 2.
+# Cần bật một lần: Settings → Pages → Source: GitHub Actions.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["1. Cài đặt website", "2. Tạo ảnh thương hiệu"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  xuat-ban:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/configure-pages@v5
+      - name: Chỉ lấy các file của website
+        run: |
+          mkdir _site
+          cp -r *.html .nojekyll robots.txt sitemap.xml assets data _site/
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4

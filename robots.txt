@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ten-tai-khoan.github.io/ten-repo/sitemap.xml

@@ -1,0 +1,9 @@
+Các file trong thư mục này là bản cắt gọn (chỉ chữ số và vài ký hiệu) của:
+
+- so-sans-*.woff2: Be Vietnam Pro, Copyright 2021 The Be Vietnam Pro Project Authors
+  (https://github.com/bettergui/BeVietnamPro)
+- so-serif-400.woff2: Noto Serif, Copyright 2022 The Noto Project Authors
+  (https://github.com/notofonts/latin-greek-cyrillic)
+
+Cả hai phát hành theo SIL Open Font License, Version 1.1.
+Toàn văn giấy phép: https://openfontlicense.org/open-font-license-official-text/

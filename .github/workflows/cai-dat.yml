@@ -1,0 +1,61 @@
+name: "1. Cài đặt website"
+# Tab Actions → "1. Cài đặt website" → Run workflow → điền form → Run workflow.
+# Ô nào để trống thì giữ nguyên. Chạy lại bao nhiêu lần cũng được.
+on:
+  workflow_dispatch:
+    inputs:
+      thuong_hieu: { description: "Tên thương hiệu (vd: An Bình Land)", required: false }
+      khau_hieu: { description: "Khẩu hiệu ngắn (vd: Bất động sản dòng tiền)", required: false }
+      mo_ta: { description: "Một câu giới thiệu (hiện ở đầu trang và khi chia sẻ link)", required: false }
+      ten: { description: "Họ tên người phụ trách", required: false }
+      chuc_danh: { description: "Chức danh (vd: Chuyên viên tư vấn)", required: false }
+      dien_thoai: { description: "Số điện thoại", required: false }
+      zalo: { description: "Số Zalo (trống = dùng số điện thoại)", required: false }
+      google_sheet: { description: "Link Google Sheet bảng hàng (trống = dùng dữ liệu minh họa)", required: false }
+      dia_chi_web: { description: "Tên miền riêng nếu có (trống = tự lấy địa chỉ github.io)", required: false }
+      tao_anh: { description: "Tạo lại ảnh thương hiệu và ảnh chia sẻ link", type: boolean, default: true }
+
+permissions:
+  contents: write
+
+jobs:
+  cai-dat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Điền thông tin vào website
+        env:
+          THUONG_HIEU: ${{ inputs.thuong_hieu }}
+          KHAU_HIEU: ${{ inputs.khau_hieu }}
+          MO_TA: ${{ inputs.mo_ta }}
+          TEN: ${{ inputs.ten }}
+          CHUC_DANH: ${{ inputs.chuc_danh }}
+          DIEN_THOAI: ${{ inputs.dien_thoai }}
+          ZALO: ${{ inputs.zalo }}
+          GOOGLE_SHEET: ${{ inputs.google_sheet }}
+          DIA_CHI_WEB: ${{ inputs.dia_chi_web }}
+        run: node cong-cu/cai-dat.js
+      - name: Cài trình duyệt để vẽ ảnh
+        if: ${{ inputs.tao_anh }}
+        run: |
+          npm install --no-save --no-package-lock playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Tạo ảnh thương hiệu
+        if: ${{ inputs.tao_anh }}
+        run: node anh-thuong-hieu/tao-anh.js
+      - name: Lưu thay đổi
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A -- '*.html' assets robots.txt sitemap.xml anh-thuong-hieu/ket-qua
+          git diff --cached --quiet || (git commit -m "Cài đặt website" && git push)
+      - name: Đóng gói ảnh để tải về
+        if: ${{ inputs.tao_anh }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: anh-thuong-hieu
+          path: |
+            anh-thuong-hieu/ket-qua
+            assets/img/og
