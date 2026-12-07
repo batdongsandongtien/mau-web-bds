@@ -66,7 +66,7 @@ for (const f of TRANG) {
   }
   if (f === "bao-mat.html") {
     const n = new Date(), ngay = [n.getDate(), n.getMonth() + 1].map(x => String(x).padStart(2, "0")).join("/") + "/" + n.getFullYear();
-    s = s.replace(/<span id="ngayApDung">đăng website<\/span>/, `<span id="ngayApDung">${ngay}</span>`);
+    s = s.replace(/<span id="ngayApDung">[^<]*<\/span>/, `<span id="ngayApDung">${ngay}</span>`);
   }
   ghi(f, s);
 }
